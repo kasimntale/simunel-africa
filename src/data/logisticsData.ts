@@ -2,27 +2,27 @@ import { LogisticsService, ServiceSlug } from '../types';
 
 export const IMAGES = {
   heroContainer:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC2uvt6h4WjS3Wz8LjopDujLngk1d1NMuFqyzSin3ykgQoqMFpf5LspmzL9eDPfDKsaTE98LMqxcfwuza6GH6g0SK2fzLE2-qvTLAFEKDb7lcN2aESKP6WfWlzHgfj5tgLChCuAXujXOg0TSKTSwIMLzx1MRMx_RayU18Kam6jPOsHkbvAuWiELZm1f3SLOCH5dq7MxT7RGZNLLWFlz-_hgIFoITM2td8j_7n5jHsBGSGTp_QXKyyI2TcS9dQ',
+    '/images/heroContainer.png',
   introContainers:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAEWyH2775eLh8etKgCfSroMig-kfzWXwHBJ9ZdK2Hw7NdrGclAj8gMQP77TLbEX7JyE2_JKR4lwbj_QF56LKRqWLakSblCkOw2QVbDM2fYAeUtDXeFG-XBmihtfzS7IdFSUm8oQ0-22_ca0DShFTkZCBQP9KAJqPkuwH1SHoiWAmN_RLWkv_S-zlnZ6iMjpgpUVPee5GXTBZu1LWVIjV24A7-KcUos8Hi4vE1cqYWtKtYQR13OkZBy1AIO',
+    '/images/introContainers.png',
   whyChooseContainers:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA6psSfvvxZEuLmIcTmA7mDOyPyAItYIH4T9YFYYoR-ko6LYiqParkjm1dF18bwmzjTRsjUJZZUT_iDH-4KR86kGCwVai5e5taePYPAl161vDaUdzaeAGoHFFGy6Xg1cpYNcjeHs50BqZJNbf3xDCA1QdgFcRwC-_ZrwRI50TRvi_EfIvMitYDua7F_Gmo0PDJ9TVwQhBgZNK4CHF9qDtm7XFxxBFexdPhd0Vn7NbuIl0IOm0wm-GtvFTHGxy6ybH8',
+    '/images/whyChooseContainers.png',
   globalNetworkMap:
-    'https://lh3.googleusercontent.com/aida/ALJJyrArYhUrrD6Ey-WtF9EydLzzfCy2g32qVeR2C8_-uf0kFDrpk2NGoFr4EpWTbATK_7aQeq841d4qLlmml6nQnQXS2GXarNCF9Xu-UpR0n3but1DDijG5pNjYA91fZQPMyLIkOqKuOZBxc8jenP2f-9JBnTCwC1jm_yb3sGZG5HnTr8b9elyW7quJ4UMaeLyAoIaWaVUsHnUd9Y5i4yMBBomOe4sgHCLkrCfCUd32fWJjMumuzHQ6i-P0ChxcaQ',
+    '/images/globalNetworkMap.png',
   quoteBannerPort:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCNLxUXk5cui-VpfGIaE_NyJ8o_GbMGKOYkxS8BUOw5G2B0_fMNQVk3dmUHTHISIcYfaQO1_13pSvtuhW_tJBzgMSVEuILFTVke8z8yPlGcliCJw9dQismibP1-fMe9rcAx2Ir72I-M7GC9ozaxMkADM9eMe9DxxxQAYYN-HdWyKWEI8PXAREXGk1Yf_ahvsJlc3YrqvsAMZclgUR7nEYqbs2YcxGrZFtxs8genudhdVIWyyvYwJ_hXjRdBGQ',
+    '/images/quoteBannerPort.png',
   roadFreight:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCfcQCdeuvhYXA7HQ8P-6vfEqUvxCj-60pVk6NzaTpWDc6DxQmRHpTqGcQElVMmUE4bA63-n4S7LH79Vb8sk8XekNSsXriEDUU4VuD3fF2bpGhM50ctw7XDNEVs3qXcLJtiT9S8TR-vM2TCbAfAMYJZ4ObCwpYx5cOD7yUJuTUd2Xoii4jZm1ApBLBqhQY_6Daqcj1VhQM_D53DO9JgmCIsxfHbZafU4e22gDlZhWCcqGbZkgGDZYC8CwSgZAxVUw',
+    '/images/roadFreight.png',
   seaFreight:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDyljxQtoGEWeX6yccqWe5ra0woW2JowqIp6ePZUrlRAk1s-eC7mdESOLrWbfwh0VKweuVLTpZvVciiqdPromHqBHWtTootAntYNjN07gybhAKu53v6LohULHFpLiU_cy0NfKQDdOORZydGQ5PYWiFl6ygBNkIQqLADy3bwyO6pPZDXz_azsjkOjKkB-IzqLEd8l9IZBhKRq1-jchdbcsxocoZZ1iXU7swVaAsmoo9MVhfazk-T-33pMStmQ8m7',
+    '/images/seaFreight.png',
   airFreight:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBf7tU02N7NP1L8kaXXvHalaGWKd87YdiqXkJQ885rlb_srp8RpiKtk64gb9bJhXzju4rdiY5LgCYMPBARCbhh7zOcYzhUiHi8O-YF9tcO4UOPl3Jjg43nkFwrpHg54dEshSmgQg28srp7mikhPfU2KKRuU6Uz4mXIQR1Wsowfnbil-PNEmZ3bbBL1X4QV14yaMV4KyxeIDcmH5QFYRe_a-EURgw4IJyHGF_h7TPmE81uJmWP_DakksOpz1Kf1e',
+    '/images/airFreight.png',
   customsClearance:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD4Q7lBpFU-LaMHPnA0SB1NqaOOENB40aCWJLKnq90XQkATsI8DQKFT5PHu3pmnOj3MlN0ohbk-j6IYnLf-f5l8sSam03RWLW4Y1qNzHUOfoaAmOpmpm7Gm5Qi5A-53lbo0Hg4Jk4KXPprsDAMLjP84m5Gb-f6sS7QqZvMCotk6mfEKEpMEL9Nj0T7YJ0pXHSTovopO00lMBj1xhgl_rN1ymqnAna7_PqpVwv8xdIm4X3XUt3DOgw0iOI3i-mQ7VPo2kGqB',
+    '/images/customsClearance.png',
   importExport:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCpkSwY_KEX-xr4CpQYYVEfkCUy4qMJmTJbczj_0oWhipLuha3z-60uLUdX_ySlqF0yIO_HNxUgUvFmD4I3OW6ED-dUe6Mg2XuTeJQiTBr1xzIu9PDUmCfcjc3LnOMzuIzpJ4lkirKEQV7b_sq773ZF5Gz66c4Rz9WJ2IXIAQUR7QmSg7LjcGJBsPZuMHvFhULdlPEHbGwfOQX3FEhoZUlaOAGzn_r11xRYkNss1_tnIUEXwW8OGMbXykwHiPq2zyM',
+    '/images/importExport.png',
   cargoHandling:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDiVwGV2ZznY-FNPP_dHHY1Tfk4rHs81Bd2TndhmHwEsQP-FHFwM4L5UCngKt6zc4KcGKP6tUjUa_Kp9MjlL2Gx5NQ466llIJ540Q-GfuTgFF2gcoZ7P95DvcQ31gLC0JOaubbXGkffQ7Or00S6Qk67nqDa9UTTq78Yt8Qrk27D3xAEu_lyH5fw7jIQEqlU4EigzGbcByCNXecNdirj_JeycT4DnRpqUS96-fxpGGsonQGrdF8d5F7GhFntbNTE_-5b',
+    '/images/cargoHandling.png',
 };
 
 export const SERVICES: LogisticsService[] = [
